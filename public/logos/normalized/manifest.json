@@ -1,0 +1,38 @@
+[
+  {
+    "input": "/logos/de-maf.png",
+    "output": "/logos/normalized/de-maf.png",
+    "width": 433,
+    "height": 100
+  },
+  {
+    "input": "/logos/glow.png",
+    "output": "/logos/normalized/glow.png",
+    "width": 166,
+    "height": 100
+  },
+  {
+    "input": "/logos/manyo-factory.webp",
+    "output": "/logos/normalized/manyo-factory.png",
+    "width": 436,
+    "height": 100
+  },
+  {
+    "input": "/logos/muldream.png",
+    "output": "/logos/normalized/muldream.png",
+    "width": 344,
+    "height": 100
+  },
+  {
+    "input": "/logos/ongredients.avif",
+    "output": "/logos/normalized/ongredients.png",
+    "width": 204,
+    "height": 36
+  },
+  {
+    "input": "/logos/podl.png",
+    "output": "/logos/normalized/podl.png",
+    "width": 204,
+    "height": 48
+  }
+]

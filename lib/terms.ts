@@ -1,0 +1,417 @@
+// 서비스 이용약관 및 개인정보 처리방침
+// 나중에 어드민 페이지에서 수정 가능하도록 설정
+
+export const TERMS_OF_SERVICE_EN = `
+Terms of Service
+Article 1 (Purpose)
+
+These Terms of Service are intended to define the rights, obligations, and responsibilities between Beautyin.site (hereinafter referred to as the "Company") and users in connection with the use of the voice-based customer insight platform service (hereinafter referred to as the "Service") provided by the Company.
+
+Article 2 (Definitions)
+
+"Service" refers to the voice-based survey and customer insight analysis platform provided by the Company.
+
+"User" refers to both members and non-members who use the Service in accordance with these Terms.
+
+"Member" refers to a person who has registered as a member by providing personal information to the Company and is eligible to continuously receive information from the Company and use the Services provided by the Company on an ongoing basis.
+
+Article 3 (Posting and Amendment of Terms)
+
+The Company shall post the contents of these Terms on the initial screen of the Service so that users can easily access them.
+
+The Company may amend these Terms as necessary, provided that such amendments do not violate relevant laws and regulations.
+
+Article 4 (Provision and Modification of Services)
+
+The Company provides the following Services:
+
+Voice-based survey services
+
+Customer insight analysis and reporting services
+
+Data visualization and dashboard services
+
+AI-assisted analysis, summaries, and insights (where available)
+
+Article 5 (Suspension of Services)
+
+The Company may temporarily suspend the provision of the Service in the event of maintenance, replacement, or failure of information and communication facilities such as computers, or interruption of communication.
+
+Article 6 (Membership Registration)
+
+Users may apply for membership by completing the registration form designated by the Company and expressing their consent to these Terms.
+
+The Company shall register applicants as members unless they fall under any of the following circumstances:
+
+The applicant has previously lost membership qualification under these Terms
+
+The registration information contains false statements, omissions, or errors
+
+Article 7 (Modification of Member Information)
+
+Members may view and modify their personal information at any time through the personal information management screen.
+
+Article 8 (Personal Information Protection)
+
+The Company shall collect the minimum amount of personal information necessary to provide the Service.
+
+The Company shall not collect information required for the performance of purchase contracts in advance at the time of membership registration.
+
+Article 9 (Obligations of the Company)
+
+The Company shall not engage in any acts prohibited by law or these Terms, or acts contrary to public order and morals, and shall make its best efforts to provide the Service continuously and stably in accordance with these Terms.
+
+Article 10 (Obligations of Members)
+
+Members shall not engage in any of the following acts:
+
+Registering false information when applying for or modifying membership
+
+Misappropriating another person's information
+
+Altering information posted by the Company
+
+Transmitting or posting information (including computer programs, etc.) other than information designated by the Company
+
+Article 11 (User Content and License)
+
+1. "User Content" includes any content submitted to or generated through the Service by the User, including (without limitation) voice recordings, transcripts, answers, survey responses, prompts, and other materials.
+2. The User represents and warrants that the User owns or has obtained all necessary rights, consents, and permissions to submit User Content and to grant the rights described in these Terms.
+3. The User grants the Company a non-exclusive, worldwide, royalty-free, sublicensable, and transferable license to host, store, reproduce, process, analyze, modify (for formatting/technical purposes only), display, and otherwise use User Content solely as necessary to provide, maintain, secure, and improve the Service, comply with legal obligations, and enforce these Terms.
+4. Secondary Use Consent. The User acknowledges and agrees that the Company may generate aggregated and/or de-identified insights, statistics, benchmarks, models, and other derivative materials from User Content and Service usage, and may use such aggregated and/or de-identified information for any lawful business purpose, including service improvement, quality assurance, security, research, product development, and marketing, provided it does not reasonably identify the User.
+5. Ownership. As between the User and the Company, the User retains ownership of User Content (to the extent the User has such rights). The Company owns and retains all right, title, and interest in and to (a) the Service and all Company technology, (b) all outputs, reports, analytics, summaries, recommendations, dashboards, and other materials generated by or through the Service ("Service Outputs"), and (c) all aggregated and/or de-identified data sets, insights, and derivative works created from User Content and Service usage ("Derived Data"). To the extent the User may have any intellectual property rights in Service Outputs or Derived Data, the User hereby assigns (and agrees to assign) such rights to the Company, and will reasonably cooperate to perfect such assignment.
+6. No Sale of Personal Information. Nothing in this Article is intended to sell personal information or grant the Company ownership of personal information as such; processing of personal information is governed by the Privacy Policy and applicable law.
+
+Article 12 (Acceptable Use)
+
+Users shall not (and shall not attempt to) do any of the following:
+1. Use the Service for any unlawful, harmful, fraudulent, or deceptive purpose.
+2. Upload, transmit, or submit User Content that infringes intellectual property rights, privacy rights, publicity rights, or other rights of any person.
+3. Collect or solicit personal data of others without proper authority and consent.
+4. Interfere with, disrupt, or degrade the Service or networks connected to the Service, including introducing malware.
+5. Bypass or attempt to bypass security controls, rate limits, access restrictions, or usage limitations.
+6. Reverse engineer, decompile, or attempt to derive source code, underlying models, or system prompts from the Service, except to the extent permitted by applicable law.
+7. Use automated means (bots/scrapers) to access the Service in a manner that may impose an unreasonable load.
+8. Share accounts, sell access, or allow unauthorized third parties to use the Service.
+
+Article 13 (Disclaimers; AI and Analysis Limitations)
+
+1. THE SERVICE IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COMPANY DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+2. The Service may include AI-assisted features (including transcription, summaries, recommendations, and analytics). Outputs may be inaccurate, incomplete, or inappropriate. Users are solely responsible for reviewing and validating outputs before relying on them.
+3. The Company does not provide legal, medical, financial, or other professional advice through the Service. Any outputs are for informational purposes only.
+4. The Company does not guarantee uninterrupted operation, error-free performance, or availability of any feature, and may modify or discontinue features at any time.
+
+Article 14 (Limitation of Liability)
+
+1. TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE COMPANY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR BUSINESS INTERRUPTION, ARISING OUT OF OR RELATED TO THE SERVICE OR THESE TERMS, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+2. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COMPANY'S TOTAL LIABILITY FOR ALL CLAIMS ARISING OUT OF OR RELATED TO THE SERVICE OR THESE TERMS SHALL NOT EXCEED THE GREATER OF (A) USD $100 OR (B) THE AMOUNT PAID BY THE USER TO THE COMPANY FOR THE SERVICE IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO THE CLAIM.
+3. Some jurisdictions do not allow certain limitations of liability; in such cases, these limitations apply to the greatest extent permitted by law.
+
+Article 15 (Indemnification)
+
+The User agrees to defend, indemnify, and hold harmless the Company and its affiliates, officers, directors, employees, and agents from and against any claims, damages, losses, liabilities, and expenses (including reasonable attorneys' fees) arising out of or related to: (a) User Content, (b) the User's use of the Service, (c) violation of these Terms, or (d) violation of any law or the rights of any third party.
+
+Article 16 (Third-Party Services; Infrastructure)
+
+The Service may rely on third-party infrastructure, hosting, storage, analytics, and processing providers. The Company is not responsible for outages, delays, or failures caused by third parties, force majeure, or circumstances beyond the Company's reasonable control.
+
+Article 17 (Termination; Suspension)
+
+1. The Company may suspend or terminate access to the Service at any time if it reasonably believes the User has violated these Terms, poses a security risk, or uses the Service in a manner that may cause harm.
+2. The User may stop using the Service at any time. Account deletion and data handling are subject to the Privacy Policy and applicable law.
+3. Upon termination, sections intended to survive (including Disclaimers, Limitation of Liability, Indemnification, and Dispute Resolution) shall survive.
+
+Article 18 (Governing Law; Venue)
+
+These Terms are governed by the laws of the State of Delaware, United States, without regard to conflict of law principles. Any dispute arising out of or related to these Terms or the Service shall be brought exclusively in the state or federal courts located in Delaware, and the parties consent to personal jurisdiction and venue in such courts.
+
+Article 19 (Miscellaneous)
+
+1. If any provision of these Terms is held invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+2. The Company's failure to enforce any right or provision shall not constitute a waiver of such right or provision.
+3. These Terms constitute the entire agreement between the Company and the User regarding the Service and supersede any prior agreements.
+
+Article 20 (Contact)
+
+Email: privacy@beautyin.site
+
+Addendum
+
+These Terms shall take effect on June 27, 2026.
+
+Last Updated: June 27, 2026
+`;
+
+export const PRIVACY_POLICY_EN = `
+Privacy Policy
+
+Article 1 (Purpose of Processing Personal Information)
+
+Beautyin.site (hereinafter referred to as the "Company") processes personal information for the following purposes. The personal information being processed shall not be used for purposes other than those listed below. If the purpose of use changes, the Company will take necessary measures, such as obtaining separate consent, in accordance with Article 18 of the Personal Information Protection Act.
+
+1. Provision of Services
+   - Provision of voice-based survey services
+   - Customer insight analysis and reporting services
+   - Data visualization and dashboard services
+   - Processing and analysis of voice recordings and transcripts
+
+2. Member Management
+   - Identity verification and personal identification in connection with the use of membership-based services
+   - Prevention of fraudulent use by unauthorized or abusive members
+   - Confirmation of intent to register, membership registration, and limitation on the number of registrations
+   - Handling of member inquiries and complaints
+
+3. Service Improvement and Development
+   - Analysis of service usage patterns and statistics
+   - Development of new services and features
+   - Quality improvement of existing services
+
+4. Legal Compliance
+   - Compliance with legal obligations and court orders
+   - Response to requests from government agencies or law enforcement authorities
+   - Prevention and investigation of illegal activities
+
+Article 2 (Processing and Retention Period of Personal Information)
+
+The Company processes and retains personal information within the personal information retention and usage period prescribed by applicable laws and regulations, or within the period agreed upon by the data subject at the time of collection.
+
+The processing and retention periods for each category of personal information are as follows:
+
+1. Membership registration and management: For 5 years after membership withdrawal (provided that if investigations or inquiries due to violations of relevant laws are ongoing, the information shall be retained until such investigations or inquiries are concluded)
+
+2. Service provision: Until termination of service use
+
+3. Voice recordings and transcripts: For 5 years after membership withdrawal or until the data subject requests deletion, whichever comes first (provided that if investigations or inquiries due to violations of relevant laws are ongoing, the information shall be retained until such investigations or inquiries are concluded)
+
+4. Service usage records and access logs: 3 years from the date of collection
+
+5. Records of improper use: 5 years from the date of the incident
+
+Notwithstanding the foregoing, the Company may retain personal information beyond the retention period in the following cases:
+
+- When required by applicable laws and regulations (e.g., Commercial Act, Framework Act on National Taxes, etc.)
+- When necessary for the investigation of illegal activities or the prevention of fraud
+- When requested by government agencies or law enforcement authorities in accordance with legal procedures
+- When there is a legitimate business need that outweighs the data subject's privacy interests
+
+Article 3 (Items of Personal Information Processed)
+
+The Company processes the following personal information items:
+
+1. Membership Registration and Management
+   - Required items for all members: Email address, password (encrypted), name, account type (user or brand)
+   - Required items for brand members: Brand name, brand website
+   - Optional items: Profile image
+
+2. Voice Data and Related Information (Sensitive Information)
+   - Voice recordings collected during survey participation
+   - Transcripts of voice recordings
+   - Analysis results derived from voice data (sentiment, intent, satisfaction indicators, etc.)
+   - Audio metadata (duration, quality, format, etc.)
+
+3. Information Automatically Collected During Service Use
+   - IP address, cookies, MAC address, device identifiers
+   - Service usage records, access records, records of improper use
+   - Device information (device type, operating system, browser type and version)
+   - Network information (connection type, network provider)
+   - Location information (if provided by the device, used only for service optimization)
+
+4. Cookies and Similar Technologies
+   - Essential cookies: Required for basic service functionality (session management, authentication)
+   - Functional cookies: Used to remember user preferences and settings
+   - Analytics cookies: Used to analyze service usage and improve user experience
+   - Cookies are stored for up to 2 years or until the user deletes them
+
+Article 4 (Provision of Personal Information to Third Parties)
+
+The Company processes personal information only within the scope specified in Article 1 (Purpose of Processing Personal Information). Personal information shall be provided to third parties only in the following cases:
+
+1. With the explicit consent of the data subject
+
+2. When required by special provisions of law (e.g., Personal Information Protection Act Article 17, 18)
+
+3. When necessary for the performance of a contract with the data subject
+
+4. When required by government agencies or law enforcement authorities in accordance with legal procedures
+
+5. When necessary to protect the life, body, or property of the data subject or a third party, and it is difficult to obtain consent
+
+6. When necessary for statistical purposes or academic research, and the information is provided in a form that cannot identify specific individuals
+
+The Company does not provide personal information to third parties for commercial purposes without the data subject's consent.
+
+Article 5 (Outsourcing of Personal Information Processing and Overseas Transfer)
+
+For efficient processing of personal information, the Company outsources certain personal information processing tasks as follows:
+
+1. Cloud Infrastructure and Data Storage Providers
+   - Service provider: Third-party cloud infrastructure and data storage providers
+   - Location: United States and other jurisdictions where such providers operate data centers
+   - Outsourced tasks: Data storage, database management, authentication-related infrastructure, backups, and monitoring
+   - Personal information transferred: Personal information and service data necessary to provide the Service (including account data and service usage data)
+   - Transfer method: Secure encrypted transmission
+   - Retention period: Same as specified in Article 2
+
+2. Processing, Analytics, and Voice Intelligence Providers
+   - Service provider: Third-party processing and analytics providers (including voice transcription, analysis, and voice synthesis where applicable)
+   - Location: United States and other jurisdictions where such providers operate
+   - Outsourced tasks: Voice transcription, analysis of audio and text, generation of summaries/insights, and voice synthesis (where used)
+   - Personal information transferred: Voice recordings, transcripts, derived analysis results, and related metadata to the minimum extent necessary for processing
+   - Transfer method: Secure encrypted transmission
+   - Retention period: Until completion of the specific processing request and as required for service delivery, unless a longer period is required by law or agreed by the data subject
+
+By using the Service, you acknowledge and consent to the transfer of your personal information to third-party service providers located outside your country of residence as described above. The Company takes reasonable measures to ensure that such providers maintain appropriate security measures and comply with applicable data protection laws.
+
+Article 6 (Rights and Obligations of Data Subjects and Methods of Exercising Them)
+
+Data subjects may exercise the following rights related to personal information protection against the Company at any time:
+
+1. Request access to personal information
+2. Request correction or deletion of personal information
+3. Request suspension of processing of personal information
+4. Request data portability (where technically feasible)
+
+To exercise these rights, data subjects may contact the Company through the following methods:
+
+- Email: privacy@beautyin.site
+- Through the personal information management screen in the Service
+
+The Company will respond to such requests within 10 business days. However, the Company may refuse or limit such requests in the following cases:
+
+- When required by law or when it is necessary to comply with legal obligations
+- When it may cause serious harm to the life, body, or property of the data subject or a third party
+- When it may significantly interfere with the Company's business operations
+- When the request is manifestly unfounded or excessive
+
+If the Company refuses a request, it will notify the data subject of the reason and provide information on how to file a complaint with the relevant supervisory authority.
+
+Article 7 (Destruction of Personal Information)
+
+The Company shall promptly destroy personal information when it becomes unnecessary due to the expiration of the retention period or the achievement of the purpose of processing.
+
+The destruction procedure and method are as follows:
+
+1. Destruction procedure: Personal information that has reached the end of its retention period or is no longer necessary is selected and destroyed with the approval of the Personal Information Protection Officer.
+
+2. Destruction method:
+   - Electronic files: Deleted in a way that makes recovery impossible
+   - Printed materials: Shredded or incinerated
+   - Voice recordings: Permanently deleted from all storage systems
+
+However, personal information may not be destroyed in the following cases:
+
+- When required to be retained by applicable laws and regulations
+- When necessary for ongoing legal proceedings or investigations
+- When there is a legitimate business need that outweighs the data subject's privacy interests
+
+Article 8 (Protection of Personal Information of Children)
+
+The Service is not intended for children under the age of 14 (or the age of majority in the user's jurisdiction). The Company does not knowingly collect personal information from children under 14.
+
+If the Company becomes aware that it has collected personal information from a child under 14 without parental consent, it will take steps to delete such information immediately.
+
+Parents or guardians who believe that their child has provided personal information to the Company should contact the Company at privacy@beautyin.site.
+
+Article 9 (Personal Information Protection Officer)
+
+The Company designates a Personal Information Protection Officer who is responsible for overseeing personal information processing and handling complaints and remedies related to personal information, as follows:
+
+- Department: Privacy Protection Team
+   - Email: privacy@beautyin.site
+- Response time: Within 10 business days
+
+Data subjects may contact the Personal Information Protection Officer for any inquiries, complaints, or requests related to personal information protection.
+
+Article 10 (Measures to Ensure the Security of Personal Information)
+
+The Company takes the following measures to ensure the security of personal information:
+
+1. Administrative measures:
+   - Establishment and implementation of internal management plans
+   - Regular employee training on personal information protection
+   - Designation of personnel responsible for personal information protection
+   - Regular audits and inspections
+
+2. Technical measures:
+   - Management of access rights to personal information processing systems
+   - Installation of access control systems and intrusion prevention systems
+   - Encryption of personal information (passwords, sensitive data)
+   - Installation of security programs (anti-virus, firewall)
+   - Secure transmission of personal information (SSL/TLS encryption)
+   - Regular security updates and patches
+
+3. Physical measures:
+   - Access control for computer rooms and data storage rooms
+   - Installation of security devices (CCTV, access cards)
+   - Restriction of access to personal information storage areas
+
+Article 11 (Use of Cookies and Similar Technologies)
+
+The Company uses cookies and similar technologies to provide, improve, and personalize the Service.
+
+1. Types of cookies used:
+   - Essential cookies: Required for basic service functionality (cannot be disabled)
+   - Functional cookies: Used to remember user preferences and settings
+   - Analytics cookies: Used to analyze service usage and improve user experience
+
+2. Cookie management:
+   - Users can control cookies through their browser settings
+   - Disabling certain cookies may affect the functionality of the Service
+   - For more information, please refer to your browser's help documentation
+
+3. Third-party cookies:
+   - The Service may use third-party analytics services that place cookies
+   - These cookies are subject to the privacy policies of the respective third parties
+
+Article 12 (Marketing and Promotional Communications)
+
+The Company may use personal information for marketing and promotional purposes only with the explicit consent of the data subject.
+
+Marketing communications may include:
+- Service updates and new feature announcements
+- Promotional offers and special events
+- Newsletter and educational content
+
+Data subjects may opt out of marketing communications at any time by:
+- Clicking the unsubscribe link in marketing emails
+- Adjusting preferences in the account settings
+- Contacting the Company at privacy@beautyin.site
+
+Article 12A (Commercial Use of Derived Data)
+
+The Company may create aggregated and/or de-identified data sets, statistics, benchmarks, and insights derived from personal information, voice recordings, transcripts, and Service usage ("Derived Data"). The Company may use, monetize, license, or sell Derived Data for lawful business purposes, provided that such Derived Data does not reasonably identify any individual or household and is processed in accordance with applicable law.
+
+The Company does not sell personal information in a manner that would reasonably identify a specific individual, except where permitted by applicable law and subject to any required notices and opt-out rights.
+
+Article 13 (Amendments to the Privacy Policy)
+
+This Privacy Policy may be amended from time to time to reflect changes in laws, regulations, or the Company's practices.
+
+When the Privacy Policy is amended, the Company will:
+- Post the amended Privacy Policy on the Service with the effective date
+- Notify users of material changes through email or prominent notice on the Service
+- Provide at least 7 days' notice before material changes take effect
+
+Continued use of the Service after the effective date of the amended Privacy Policy constitutes acceptance of the changes.
+
+Article 14 (Governing Law and Dispute Resolution)
+
+This Privacy Policy is governed by the laws of the State of Delaware, United States, without regard to conflict of law principles.
+
+Any disputes arising from or related to this Privacy Policy or the processing of personal information shall be resolved through:
+1. Good faith negotiations between the parties
+2. Mediation or arbitration, if agreed upon by both parties
+3. The state or federal courts located in Delaware, and the parties consent to personal jurisdiction and venue in such courts
+
+Article 15 (Company Information)
+
+Company Name: Beautyin.site
+Email: privacy@beautyin.site
+Website: https://beautyin.site
+
+Addendum
+
+This Privacy Policy shall take effect on June 27, 2026.
+
+Last Updated: June 27, 2026
+`;
